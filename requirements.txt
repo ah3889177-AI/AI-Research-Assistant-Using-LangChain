@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+ddgs
+transformers
+sentencepiece
+accelerate
+gradio
+torch
+requests
